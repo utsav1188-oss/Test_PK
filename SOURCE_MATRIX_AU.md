@@ -66,4 +66,6 @@ For each metric, capture:
 - **source URL** (exact page)
 - **evidence note** (how derived)
 - **confidence** (high/medium/low)
+- **colour status** (🟩 PASS / 🟥 FAIL / 🟨 REVIEW)
+- **boxed detail** in brackets (e.g., `[2.0km from nearest school]`)
 
